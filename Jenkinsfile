@@ -8,7 +8,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                echo 'Checking out my source code now'
+                echo 'Checking out source code now'
                 checkout scm
             }
         }
@@ -16,7 +16,7 @@ pipeline {
         stage('Build') {
             steps {
                 echo 'Build stage now started'
-                sh 'echo Building my application...'
+                sh 'echo Building application...'
             }
         }
 
