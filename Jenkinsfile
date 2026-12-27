@@ -15,7 +15,7 @@ pipeline {
 
         stage('Build') {
             steps {
-                echo 'Build stage now started'
+                echo 'Build stage now started successfully'
                 sh 'echo Building application...'
             }
         }
