@@ -9,28 +9,28 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                echo 'Checking out source code'
+                echo 'Checking out my source code'
                 checkout scm
             }
         }
 
         stage('Build') {
             steps {
-                echo 'Build stage started'
-                sh 'echo Building application...'
+                echo 'Build stage now started'
+                sh 'echo Building my application...'
             }
         }
 
         stage('Test') {
             steps {
-                echo 'Running tests'
+                echo 'Running tests now'
                 sh 'echo All tests passed'
             }
         }
 
         stage('Deploy') {
             steps {
-                echo 'Deploy stage started'
+                echo 'Deploy stage started now'
                 sh 'echo Application deployed successfully'
             }
         }
